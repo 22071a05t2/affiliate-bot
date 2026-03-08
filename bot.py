@@ -1,5 +1,3 @@
-source ~/myenv/bin/activate
-python3 -c "
 import asyncio
 from telethon.sync import TelegramClient
 from telethon.sessions import StringSession
@@ -10,10 +8,3 @@ async def main():
         print('SESSION STRING:')
         print(client.session.save())
 asyncio.run(main())
-"
-```
-It prints a long string — copy it carefully.
-
-**Step 2 — On Railway dashboard → Variables → add:**
-```
-TELEGRAM_SESSION = paste the long string here
